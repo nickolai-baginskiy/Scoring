@@ -1,0 +1,92 @@
+{
+  "as_of": "2026-09-30",
+  "raw": 1976761,
+  "waterfall": {
+    "cancelled_or_commitment": 267150,
+    "eligible": 1604261,
+    "inconsistent_event": 64,
+    "invalid_approval_amount": 1,
+    "invalid_chargeoff_dates": 24,
+    "invalid_funding_dates": 994,
+    "no_disbursement": 1795,
+    "incomplete_24m": 102472
+  },
+  "sources": {
+    "FOIA_7a_FY1991_FY1999_asof_260930.csv": {
+      "cancelled_or_commitment": 43666,
+      "eligible": 292567,
+      "inconsistent_event": 38,
+      "invalid_approval_amount": 1,
+      "invalid_chargeoff_dates": 5,
+      "invalid_funding_dates": 507,
+      "no_disbursement": 249
+    },
+    "FOIA_7a_FY2000_FY2009_asof_260930.csv": {
+      "cancelled_or_commitment": 82276,
+      "eligible": 606757,
+      "incomplete_24m": 1,
+      "inconsistent_event": 5,
+      "invalid_funding_dates": 14,
+      "no_disbursement": 1280
+    },
+    "FOIA_7a_FY2010_FY2019_asof_260930.csv": {
+      "cancelled_or_commitment": 66788,
+      "eligible": 478256,
+      "incomplete_24m": 8,
+      "inconsistent_event": 10,
+      "invalid_chargeoff_dates": 2,
+      "invalid_funding_dates": 424,
+      "no_disbursement": 263
+    },
+    "FOIA_7a_FY2020_Present_asof_260930.csv": {
+      "cancelled_or_commitment": 74420,
+      "eligible": 226681,
+      "incomplete_24m": 102463,
+      "inconsistent_event": 11,
+      "invalid_chargeoff_dates": 17,
+      "invalid_funding_dates": 49,
+      "no_disbursement": 3
+    }
+  },
+  "approvals_by_fy": {
+    "1991": 18444,
+    "1992": 23655,
+    "1993": 26291,
+    "1994": 36049,
+    "1995": 55548,
+    "1996": 45853,
+    "1997": 45288,
+    "1998": 42271,
+    "1999": 43634,
+    "2000": 43748,
+    "2001": 42958,
+    "2002": 51666,
+    "2003": 67306,
+    "2004": 81133,
+    "2005": 95900,
+    "2006": 97291,
+    "2007": 99606,
+    "2008": 69437,
+    "2009": 41288,
+    "2010": 47000,
+    "2011": 53710,
+    "2012": 44376,
+    "2013": 46395,
+    "2014": 52044,
+    "2015": 63461,
+    "2016": 64074,
+    "2017": 62430,
+    "2018": 60354,
+    "2019": 51907,
+    "2020": 42298,
+    "2021": 51856,
+    "2022": 47678,
+    "2023": 57362,
+    "2024": 70242,
+    "2025": 78078,
+    "2026": 56130
+  },
+  "model_rows": 698503,
+  "events": 27928,
+  "model_events": 4933
+}

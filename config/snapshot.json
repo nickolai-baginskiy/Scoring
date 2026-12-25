@@ -1,0 +1,39 @@
+{
+  "as_of": "2026-09-30",
+  "catalog": "https://data.sba.gov/dataset/7a-504-foia",
+  "dictionary": "https://data.sba.gov/sites/default/files/uploaded_resources/7a_504_foia_data_dictionary.xlsx",
+  "sources": [
+    {
+      "file": "FOIA_7a_FY1991_FY1999_asof_260930.csv",
+      "url": "https://data.sba.gov/sites/default/files/uploaded_resources/FOIA_7a_FY1991_FY1999_asof_260930.csv",
+      "bytes": 146535485,
+      "sha256": "d28df8e5d78a7aedcfb03693c5d42f0f0a38557470b5c8201cafce326e5c567d",
+      "fy_min": 1991,
+      "fy_max": 1999
+    },
+    {
+      "file": "FOIA_7a_FY2000_FY2009_asof_260930.csv",
+      "url": "https://data.sba.gov/sites/default/files/uploaded_resources/FOIA_7a_FY2000_FY2009_asof_260930.csv",
+      "bytes": 318696252,
+      "sha256": "e0122bce7e468fc1c4bb6f0a24100bfa0ead8c6065332a2b28cb01671ba5273e",
+      "fy_min": 2000,
+      "fy_max": 2009
+    },
+    {
+      "file": "FOIA_7a_FY2010_FY2019_asof_260930.csv",
+      "url": "https://data.sba.gov/sites/default/files/uploaded_resources/FOIA_7a_FY2010_FY2019_asof_260930.csv",
+      "bytes": 255300948,
+      "sha256": "39aa32b71fb5dbb4bfb178c9b3d597c92bb6903622027c2f8360d13e57d0abb2",
+      "fy_min": 2010,
+      "fy_max": 2019
+    },
+    {
+      "file": "FOIA_7a_FY2020_Present_asof_260930.csv",
+      "url": "https://data.sba.gov/sites/default/files/uploaded_resources/FOIA_7a_FY2020_Present_asof_260930.csv",
+      "bytes": 188484797,
+      "sha256": "b56194df6da2c22c318fcfc9f8f087152bc54e2be391c4cc70316514c37ef8e6",
+      "fy_min": 2020,
+      "fy_max": 2026
+    }
+  ]
+}

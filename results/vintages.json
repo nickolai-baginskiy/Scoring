@@ -1,0 +1,352 @@
+[
+  {
+    "year": 1990,
+    "loans": 275,
+    "events": 2,
+    "approvals_usd": 52600343.0,
+    "gross_charged_usd": 34755.89,
+    "valid_rate": 0,
+    "model_rows": 0,
+    "event_rate": 0.00727273
+  },
+  {
+    "year": 1991,
+    "loans": 14583,
+    "events": 210,
+    "approvals_usd": 3329554605.74,
+    "gross_charged_usd": 16857524.16,
+    "valid_rate": 0,
+    "model_rows": 0,
+    "event_rate": 0.01440033
+  },
+  {
+    "year": 1992,
+    "loans": 19883,
+    "events": 175,
+    "approvals_usd": 4861235087.28,
+    "gross_charged_usd": 13895194.45,
+    "valid_rate": 0,
+    "model_rows": 0,
+    "event_rate": 0.00880149
+  },
+  {
+    "year": 1993,
+    "loans": 22526,
+    "events": 165,
+    "approvals_usd": 5656304136.99,
+    "gross_charged_usd": 14156699.53,
+    "valid_rate": 0,
+    "model_rows": 0,
+    "event_rate": 0.00732487
+  },
+  {
+    "year": 1994,
+    "loans": 31572,
+    "events": 334,
+    "approvals_usd": 7005377940.45,
+    "gross_charged_usd": 19210412.24,
+    "valid_rate": 0,
+    "model_rows": 0,
+    "event_rate": 0.01057899
+  },
+  {
+    "year": 1995,
+    "loans": 47043,
+    "events": 892,
+    "approvals_usd": 7248705497.64,
+    "gross_charged_usd": 48810584.51,
+    "valid_rate": 0,
+    "model_rows": 0,
+    "event_rate": 0.01896138
+  },
+  {
+    "year": 1996,
+    "loans": 38034,
+    "events": 640,
+    "approvals_usd": 6506888755.19,
+    "gross_charged_usd": 37028836.45,
+    "valid_rate": 0,
+    "model_rows": 0,
+    "event_rate": 0.01682705
+  },
+  {
+    "year": 1997,
+    "loans": 41372,
+    "events": 743,
+    "approvals_usd": 8342245991.51,
+    "gross_charged_usd": 52413182.01,
+    "valid_rate": 0,
+    "model_rows": 0,
+    "event_rate": 0.01795901
+  },
+  {
+    "year": 1998,
+    "loans": 35290,
+    "events": 571,
+    "approvals_usd": 7850925371.36,
+    "gross_charged_usd": 42937592.99,
+    "valid_rate": 0,
+    "model_rows": 0,
+    "event_rate": 0.01618022
+  },
+  {
+    "year": 1999,
+    "loans": 39862,
+    "events": 564,
+    "approvals_usd": 9263614625.0,
+    "gross_charged_usd": 43085839.2,
+    "valid_rate": 0,
+    "model_rows": 0,
+    "event_rate": 0.01414881
+  },
+  {
+    "year": 2000,
+    "loans": 39694,
+    "events": 601,
+    "approvals_usd": 9203508038.45,
+    "gross_charged_usd": 56573486.38,
+    "valid_rate": 0,
+    "model_rows": 0,
+    "event_rate": 0.01514083
+  },
+  {
+    "year": 2001,
+    "loans": 37252,
+    "events": 521,
+    "approvals_usd": 8699382220.15,
+    "gross_charged_usd": 50332030.06,
+    "valid_rate": 0,
+    "model_rows": 0,
+    "event_rate": 0.01398583
+  },
+  {
+    "year": 2002,
+    "loans": 45880,
+    "events": 452,
+    "approvals_usd": 10104689708.16,
+    "gross_charged_usd": 23850564.66,
+    "valid_rate": 0,
+    "model_rows": 0,
+    "event_rate": 0.00985179
+  },
+  {
+    "year": 2003,
+    "loans": 60498,
+    "events": 758,
+    "approvals_usd": 10335635196.0,
+    "gross_charged_usd": 18425164.92,
+    "valid_rate": 0,
+    "model_rows": 0,
+    "event_rate": 0.01252934
+  },
+  {
+    "year": 2004,
+    "loans": 73497,
+    "events": 1536,
+    "approvals_usd": 11857894401.0,
+    "gross_charged_usd": 52887596.03,
+    "valid_rate": 0,
+    "model_rows": 0,
+    "event_rate": 0.02089881
+  },
+  {
+    "year": 2005,
+    "loans": 82081,
+    "events": 1725,
+    "approvals_usd": 13287835084.01,
+    "gross_charged_usd": 68969865.43,
+    "valid_rate": 0,
+    "model_rows": 0,
+    "event_rate": 0.02101583
+  },
+  {
+    "year": 2006,
+    "loans": 89970,
+    "events": 3790,
+    "approvals_usd": 12968717047.0,
+    "gross_charged_usd": 156702823.55,
+    "valid_rate": 0,
+    "model_rows": 0,
+    "event_rate": 0.04212515
+  },
+  {
+    "year": 2007,
+    "loans": 86703,
+    "events": 5514,
+    "approvals_usd": 12655905823.33,
+    "gross_charged_usd": 258223682.71,
+    "valid_rate": 0,
+    "model_rows": 0,
+    "event_rate": 0.06359642
+  },
+  {
+    "year": 2008,
+    "loans": 57138,
+    "events": 2789,
+    "approvals_usd": 10563165385.27,
+    "gross_charged_usd": 151058142.02,
+    "valid_rate": 3937,
+    "model_rows": 0,
+    "event_rate": 0.04881165
+  },
+  {
+    "year": 2009,
+    "loans": 39509,
+    "events": 927,
+    "approvals_usd": 8606719467.66,
+    "gross_charged_usd": 40780734.52,
+    "valid_rate": 33044,
+    "model_rows": 0,
+    "event_rate": 0.02346301
+  },
+  {
+    "year": 2010,
+    "loans": 41497,
+    "events": 450,
+    "approvals_usd": 11287224301.0,
+    "gross_charged_usd": 17729088.84,
+    "valid_rate": 40858,
+    "model_rows": 39287,
+    "event_rate": 0.01084416
+  },
+  {
+    "year": 2011,
+    "loans": 42617,
+    "events": 250,
+    "approvals_usd": 14920306125.0,
+    "gross_charged_usd": 12166651.68,
+    "valid_rate": 42480,
+    "model_rows": 42252,
+    "event_rate": 0.0058662
+  },
+  {
+    "year": 2012,
+    "loans": 38436,
+    "events": 223,
+    "approvals_usd": 13448854000.0,
+    "gross_charged_usd": 13938502.8,
+    "valid_rate": 38208,
+    "model_rows": 38126,
+    "event_rate": 0.00580185
+  },
+  {
+    "year": 2013,
+    "loans": 40348,
+    "events": 259,
+    "approvals_usd": 15461803800.0,
+    "gross_charged_usd": 20113994.8,
+    "valid_rate": 40272,
+    "model_rows": 40223,
+    "event_rate": 0.00641915
+  },
+  {
+    "year": 2014,
+    "loans": 47827,
+    "events": 307,
+    "approvals_usd": 17970159200.0,
+    "gross_charged_usd": 20037151.37,
+    "valid_rate": 47809,
+    "model_rows": 47788,
+    "event_rate": 0.00641897
+  },
+  {
+    "year": 2015,
+    "loans": 54254,
+    "events": 332,
+    "approvals_usd": 20175337500.0,
+    "gross_charged_usd": 22582784.02,
+    "valid_rate": 54247,
+    "model_rows": 54240,
+    "event_rate": 0.00611936
+  },
+  {
+    "year": 2016,
+    "loans": 56372,
+    "events": 507,
+    "approvals_usd": 22002653543.0,
+    "gross_charged_usd": 43181495.59,
+    "valid_rate": 56363,
+    "model_rows": 56353,
+    "event_rate": 0.00899383
+  },
+  {
+    "year": 2017,
+    "loans": 58397,
+    "events": 563,
+    "approvals_usd": 23686485000.0,
+    "gross_charged_usd": 46808321.01,
+    "valid_rate": 58393,
+    "model_rows": 58392,
+    "event_rate": 0.00964091
+  },
+  {
+    "year": 2018,
+    "loans": 53534,
+    "events": 489,
+    "approvals_usd": 22615826600.0,
+    "gross_charged_usd": 37891933.81,
+    "valid_rate": 53529,
+    "model_rows": 53531,
+    "event_rate": 0.00913438
+  },
+  {
+    "year": 2019,
+    "loans": 46524,
+    "events": 191,
+    "approvals_usd": 20585124700.0,
+    "gross_charged_usd": 17010901.95,
+    "valid_rate": 46522,
+    "model_rows": 46522,
+    "event_rate": 0.00410541
+  },
+  {
+    "year": 2020,
+    "loans": 35124,
+    "events": 102,
+    "approvals_usd": 19271799700.0,
+    "gross_charged_usd": 7612748.85,
+    "valid_rate": 35115,
+    "model_rows": 35123,
+    "event_rate": 0.002904
+  },
+  {
+    "year": 2021,
+    "loans": 47157,
+    "events": 132,
+    "approvals_usd": 31817998300.0,
+    "gross_charged_usd": 8686782.14,
+    "valid_rate": 47125,
+    "model_rows": 47155,
+    "event_rate": 0.00279916
+  },
+  {
+    "year": 2022,
+    "loans": 45287,
+    "events": 378,
+    "approvals_usd": 25600900500.0,
+    "gross_charged_usd": 39505607.58,
+    "valid_rate": 45250,
+    "model_rows": 45286,
+    "event_rate": 0.00834677
+  },
+  {
+    "year": 2023,
+    "loans": 50429,
+    "events": 480,
+    "approvals_usd": 23591326500.0,
+    "gross_charged_usd": 52355280.16,
+    "valid_rate": 50429,
+    "model_rows": 50429,
+    "event_rate": 0.00951833
+  },
+  {
+    "year": 2024,
+    "loans": 43796,
+    "events": 356,
+    "approvals_usd": 19954891100.0,
+    "gross_charged_usd": 23799439.97,
+    "valid_rate": 43796,
+    "model_rows": 43796,
+    "event_rate": 0.0081286
+  }
+]
