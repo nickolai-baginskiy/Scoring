@@ -16,7 +16,9 @@ from .design import rolling, holdout, split, watchlist, map_region
 from .source import WORK, save_json
 
 FISCAL_YEARS = range(2018, 2025)
-PRIMARY = ("logit", "boost")
+BASE_MODEL = "logit"
+CHALLENGER = "boost"
+MODEL_KEYS = (BASE_MODEL, CHALLENGER)
 AUDIT = "term_probe"
 PROBS = ["base", "logit", "boost", "logit_cal", "boost_cal", "nominal", AUDIT]
 
@@ -59,7 +61,7 @@ def classifier(kind):
 
 
 def logits(p):
-    return logit(np.clip(p, 1e-7, 1 - 1e-7)).reshape(-1, 1)
+    return logit(np.clip(np.asarray(p, dtype=float), 1e-7, 1 - 1e-7)).reshape(-1, 1)
 
 
 def predict(est, x):
@@ -78,6 +80,34 @@ def calibrate(p, y):
 
 def adjust(p, intercept, slope):
     return expit(intercept + slope * logits(p).ravel())
+
+
+def importance(model, prep, x, test):
+    """Jointly shuffle all logit contributions for one input within a funding month."""
+    from sklearn.metrics import roc_auc_score
+
+    rng = np.random.default_rng(41)
+    logodds = model.decision_function(x)
+    baseline = roc_auc_score(test.y, logodds)
+    names = prep.get_feature_names_out()
+    part = x.multiply(model.coef_).tocsr()
+    blocks = list(test.groupby(test.funded.dt.to_period("M")).indices.values())
+    out = {}
+    for key in FEATURES:
+        cols = [
+            idx for idx, v in enumerate(names) if v == key or v.startswith(key + "_")
+        ]
+        if not cols:
+            raise ValueError(f"Missing column group {key}")
+        term = np.asarray(part[:, cols].sum(axis=1)).ravel()
+        scores = []
+        for _ in range(3):
+            shuffled = term.copy()
+            for ids in blocks:
+                shuffled[ids] = rng.permutation(term[ids])
+            scores.append(roc_auc_score(test.y, logodds - term + shuffled))
+        out[key] = float(baseline - np.mean(scores))
+    return out
 
 
 def fit_fold(d, w):
@@ -108,7 +138,7 @@ def fit_fold(d, w):
             "to": str(frame.funded.max().date()),
         }
     for keys, numbers in [
-        (PRIMARY, NUM),
+        (MODEL_KEYS, NUM),
         (("nominal",), [*NUM[:-1], "rate"]),
         ((AUDIT,), [*NUM, "term_audit"]),
     ]:
@@ -116,7 +146,7 @@ def fit_fold(d, w):
         prep = encoder(numbers)
         x = prep.fit_transform(train[cols])
         t = prep.transform(test[cols])
-        if keys == PRIMARY:
+        if keys == MODEL_KEYS:
             sub = encoder(numbers)
             u = sub.fit_transform(inner[cols])
             v = sub.transform(cal[cols])
@@ -124,7 +154,7 @@ def fit_fold(d, w):
             model = classifier(key).fit(x, train.y)
             pt = predict(model, t)
             pred[key] = pt
-            if key in PRIMARY:
+            if key in MODEL_KEYS:
                 provisional = classifier(key).fit(u, inner.y)
                 a, s = calibrate(predict(provisional, v), cal.y)
                 pred[key + "_cal"] = adjust(pt, a, s)
@@ -133,9 +163,11 @@ def fit_fold(d, w):
                     joblib.dump(
                         (prep, model, 0.0, 1.0), WORK / f"{key}.joblib", compress=3
                     )
-            if w.name == "FY2024" and key == "logit":
+            if key == BASE_MODEL:
+                meta["permutation_auc_loss"] = importance(model, prep, t, test)
+            if w.name == "FY2024" and key == BASE_MODEL:
                 terms = [
-                    {"feature": name, "weight": round(float(vv), 7)}
+                    {"feature": name, "weight": float(vv)}
                     for name, vv in zip(prep.get_feature_names_out(), model.coef_[0])
                 ]
                 normal = prep.named_transformers_["num"]
@@ -160,13 +192,17 @@ def fit_fold(d, w):
     local = train[map_region(train.state, h).eq("high")]
     mask = pred.region.eq("high")
     prep = encoder(NUM)
-    m = classifier("logit").fit(prep.fit_transform(local[FEATURES]), local.y)
-    pred["local_logit"] = np.nan
-    pred.loc[mask, "local_logit"] = predict(m, prep.transform(test.loc[mask, FEATURES]))
+    X_local = prep.fit_transform(local[FEATURES])
+    T_local = prep.transform(test.loc[mask, FEATURES])
+    for key in MODEL_KEYS:
+        m = classifier(key).fit(X_local, local.y)
+        col = "local_" + key
+        pred[col] = np.nan
+        pred.loc[mask, col] = predict(m, T_local)
+        if not pred[col].notna().equals(mask):
+            raise ValueError("Local scoring population is inconsistent")
     meta["local_train"] = {"n": len(local), "events": int(local.y.sum())}
-    if not np.isfinite(pred[PROBS]).all().all() or not pred.local_logit.notna().equals(
-        mask
-    ):
+    if not np.isfinite(pred[PROBS]).all().all():
         raise ValueError("Incomplete predictions")
     return pred, meta
 

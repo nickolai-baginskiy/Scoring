@@ -144,7 +144,7 @@ def prepare():
             z, reasons = reduce_chunk(d)
             counts.update(reasons)
             for name in CAT + ["state"]:
-                z[name] = z[name].astype("category")
+                z[name] = z[name].astype("string")
             parts.append(z)
         flows[file] = dict(sorted(counts.items()))
         print(file, sum(counts.values()), counts["eligible"], flush=True)

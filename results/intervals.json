@@ -1,0 +1,37 @@
+{
+  "fixed_boost_minus_logit": {
+    "months_used": 28,
+    "total_months": 28,
+    "mean_monthly_delta": 0.005028336854212144,
+    "low": -0.002099500941703586,
+    "high": 0.009798492229061253
+  },
+  "walk_boost_minus_logit": {
+    "months_used": 84,
+    "total_months": 84,
+    "mean_monthly_delta": 0.017463535526080435,
+    "low": 0.008118575017973476,
+    "high": 0.027018527143042113
+  },
+  "walk_common_boost_minus_logit": {
+    "months_used": 28,
+    "total_months": 28,
+    "mean_monthly_delta": 0.0074605138949985095,
+    "low": -0.0014476143432464084,
+    "high": 0.014151278159741864
+  },
+  "walk_minus_fixed_logit": {
+    "months_used": 28,
+    "total_months": 28,
+    "mean_monthly_delta": -0.0061646170072734985,
+    "low": -0.012511438122854083,
+    "high": 0.0014863040125167792
+  },
+  "walk_minus_fixed_boost": {
+    "months_used": 28,
+    "total_months": 28,
+    "mean_monthly_delta": -0.0037324399664871327,
+    "low": -0.007901005082177734,
+    "high": 0.0012146759440207146
+  }
+}

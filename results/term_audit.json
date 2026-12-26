@@ -1,0 +1,750 @@
+{
+  "terms": [
+    {
+      "term_audit": 3.0,
+      "size": 521,
+      "sum": 7,
+      "mean": 0.0134357
+    },
+    {
+      "term_audit": 4.0,
+      "size": 517,
+      "sum": 13,
+      "mean": 0.0251451
+    },
+    {
+      "term_audit": 6.0,
+      "size": 739,
+      "sum": 12,
+      "mean": 0.0162382
+    },
+    {
+      "term_audit": 7.0,
+      "size": 555,
+      "sum": 10,
+      "mean": 0.018018
+    },
+    {
+      "term_audit": 8.0,
+      "size": 501,
+      "sum": 8,
+      "mean": 0.0159681
+    },
+    {
+      "term_audit": 9.0,
+      "size": 504,
+      "sum": 4,
+      "mean": 0.0079365
+    },
+    {
+      "term_audit": 12.0,
+      "size": 5220,
+      "sum": 9,
+      "mean": 0.0017241
+    },
+    {
+      "term_audit": 13.0,
+      "size": 848,
+      "sum": 6,
+      "mean": 0.0070755
+    },
+    {
+      "term_audit": 18.0,
+      "size": 556,
+      "sum": 4,
+      "mean": 0.0071942
+    },
+    {
+      "term_audit": 23.0,
+      "size": 502,
+      "sum": 3,
+      "mean": 0.0059761
+    },
+    {
+      "term_audit": 24.0,
+      "size": 3600,
+      "sum": 9,
+      "mean": 0.0025
+    },
+    {
+      "term_audit": 25.0,
+      "size": 655,
+      "sum": 5,
+      "mean": 0.0076336
+    },
+    {
+      "term_audit": 26.0,
+      "size": 527,
+      "sum": 3,
+      "mean": 0.0056926
+    },
+    {
+      "term_audit": 27.0,
+      "size": 570,
+      "sum": 6,
+      "mean": 0.0105263
+    },
+    {
+      "term_audit": 30.0,
+      "size": 662,
+      "sum": 4,
+      "mean": 0.0060423
+    },
+    {
+      "term_audit": 32.0,
+      "size": 545,
+      "sum": 7,
+      "mean": 0.012844
+    },
+    {
+      "term_audit": 33.0,
+      "size": 530,
+      "sum": 6,
+      "mean": 0.0113208
+    },
+    {
+      "term_audit": 34.0,
+      "size": 501,
+      "sum": 6,
+      "mean": 0.011976
+    },
+    {
+      "term_audit": 35.0,
+      "size": 637,
+      "sum": 6,
+      "mean": 0.0094192
+    },
+    {
+      "term_audit": 36.0,
+      "size": 7857,
+      "sum": 12,
+      "mean": 0.0015273
+    },
+    {
+      "term_audit": 37.0,
+      "size": 667,
+      "sum": 24,
+      "mean": 0.035982
+    },
+    {
+      "term_audit": 38.0,
+      "size": 605,
+      "sum": 40,
+      "mean": 0.0661157
+    },
+    {
+      "term_audit": 39.0,
+      "size": 719,
+      "sum": 47,
+      "mean": 0.0653686
+    },
+    {
+      "term_audit": 40.0,
+      "size": 597,
+      "sum": 31,
+      "mean": 0.0519263
+    },
+    {
+      "term_audit": 41.0,
+      "size": 564,
+      "sum": 45,
+      "mean": 0.0797872
+    },
+    {
+      "term_audit": 42.0,
+      "size": 849,
+      "sum": 31,
+      "mean": 0.0365135
+    },
+    {
+      "term_audit": 43.0,
+      "size": 567,
+      "sum": 48,
+      "mean": 0.0846561
+    },
+    {
+      "term_audit": 44.0,
+      "size": 547,
+      "sum": 26,
+      "mean": 0.047532
+    },
+    {
+      "term_audit": 45.0,
+      "size": 568,
+      "sum": 39,
+      "mean": 0.068662
+    },
+    {
+      "term_audit": 46.0,
+      "size": 572,
+      "sum": 26,
+      "mean": 0.0454545
+    },
+    {
+      "term_audit": 47.0,
+      "size": 699,
+      "sum": 28,
+      "mean": 0.0400572
+    },
+    {
+      "term_audit": 48.0,
+      "size": 6413,
+      "sum": 36,
+      "mean": 0.0056136
+    },
+    {
+      "term_audit": 49.0,
+      "size": 696,
+      "sum": 15,
+      "mean": 0.0215517
+    },
+    {
+      "term_audit": 50.0,
+      "size": 631,
+      "sum": 11,
+      "mean": 0.0174326
+    },
+    {
+      "term_audit": 51.0,
+      "size": 713,
+      "sum": 15,
+      "mean": 0.0210379
+    },
+    {
+      "term_audit": 52.0,
+      "size": 671,
+      "sum": 19,
+      "mean": 0.0283159
+    },
+    {
+      "term_audit": 53.0,
+      "size": 624,
+      "sum": 16,
+      "mean": 0.025641
+    },
+    {
+      "term_audit": 54.0,
+      "size": 880,
+      "sum": 19,
+      "mean": 0.0215909
+    },
+    {
+      "term_audit": 55.0,
+      "size": 578,
+      "sum": 12,
+      "mean": 0.0207612
+    },
+    {
+      "term_audit": 56.0,
+      "size": 622,
+      "sum": 12,
+      "mean": 0.0192926
+    },
+    {
+      "term_audit": 57.0,
+      "size": 614,
+      "sum": 6,
+      "mean": 0.009772
+    },
+    {
+      "term_audit": 58.0,
+      "size": 623,
+      "sum": 7,
+      "mean": 0.011236
+    },
+    {
+      "term_audit": 59.0,
+      "size": 1325,
+      "sum": 7,
+      "mean": 0.005283
+    },
+    {
+      "term_audit": 60.0,
+      "size": 58863,
+      "sum": 38,
+      "mean": 0.0006456
+    },
+    {
+      "term_audit": 61.0,
+      "size": 969,
+      "sum": 36,
+      "mean": 0.0371517
+    },
+    {
+      "term_audit": 62.0,
+      "size": 1020,
+      "sum": 92,
+      "mean": 0.0901961
+    },
+    {
+      "term_audit": 63.0,
+      "size": 1892,
+      "sum": 107,
+      "mean": 0.0565539
+    },
+    {
+      "term_audit": 64.0,
+      "size": 854,
+      "sum": 116,
+      "mean": 0.1358314
+    },
+    {
+      "term_audit": 65.0,
+      "size": 776,
+      "sum": 113,
+      "mean": 0.1456186
+    },
+    {
+      "term_audit": 66.0,
+      "size": 2420,
+      "sum": 132,
+      "mean": 0.0545455
+    },
+    {
+      "term_audit": 67.0,
+      "size": 726,
+      "sum": 133,
+      "mean": 0.1831956
+    },
+    {
+      "term_audit": 68.0,
+      "size": 687,
+      "sum": 132,
+      "mean": 0.1921397
+    },
+    {
+      "term_audit": 69.0,
+      "size": 749,
+      "sum": 103,
+      "mean": 0.1375167
+    },
+    {
+      "term_audit": 70.0,
+      "size": 715,
+      "sum": 108,
+      "mean": 0.151049
+    },
+    {
+      "term_audit": 71.0,
+      "size": 788,
+      "sum": 86,
+      "mean": 0.1091371
+    },
+    {
+      "term_audit": 72.0,
+      "size": 6716,
+      "sum": 94,
+      "mean": 0.0139964
+    },
+    {
+      "term_audit": 73.0,
+      "size": 791,
+      "sum": 99,
+      "mean": 0.125158
+    },
+    {
+      "term_audit": 74.0,
+      "size": 713,
+      "sum": 55,
+      "mean": 0.0771388
+    },
+    {
+      "term_audit": 75.0,
+      "size": 809,
+      "sum": 57,
+      "mean": 0.0704574
+    },
+    {
+      "term_audit": 76.0,
+      "size": 667,
+      "sum": 58,
+      "mean": 0.0869565
+    },
+    {
+      "term_audit": 77.0,
+      "size": 619,
+      "sum": 30,
+      "mean": 0.0484653
+    },
+    {
+      "term_audit": 78.0,
+      "size": 948,
+      "sum": 22,
+      "mean": 0.0232068
+    },
+    {
+      "term_audit": 79.0,
+      "size": 600,
+      "sum": 7,
+      "mean": 0.0116667
+    },
+    {
+      "term_audit": 80.0,
+      "size": 693,
+      "sum": 11,
+      "mean": 0.015873
+    },
+    {
+      "term_audit": 81.0,
+      "size": 792,
+      "sum": 4,
+      "mean": 0.0050505
+    },
+    {
+      "term_audit": 82.0,
+      "size": 1026,
+      "sum": 10,
+      "mean": 0.0097466
+    },
+    {
+      "term_audit": 83.0,
+      "size": 2098,
+      "sum": 3,
+      "mean": 0.0014299
+    },
+    {
+      "term_audit": 84.0,
+      "size": 138518,
+      "sum": 24,
+      "mean": 0.0001733
+    },
+    {
+      "term_audit": 85.0,
+      "size": 1144,
+      "sum": 3,
+      "mean": 0.0026224
+    },
+    {
+      "term_audit": 86.0,
+      "size": 1110,
+      "sum": 5,
+      "mean": 0.0045045
+    },
+    {
+      "term_audit": 87.0,
+      "size": 2512,
+      "sum": 3,
+      "mean": 0.0011943
+    },
+    {
+      "term_audit": 88.0,
+      "size": 995,
+      "sum": 4,
+      "mean": 0.0040201
+    },
+    {
+      "term_audit": 89.0,
+      "size": 802,
+      "sum": 3,
+      "mean": 0.0037406
+    },
+    {
+      "term_audit": 90.0,
+      "size": 3434,
+      "sum": 2,
+      "mean": 0.0005824
+    },
+    {
+      "term_audit": 91.0,
+      "size": 746,
+      "sum": 0,
+      "mean": 0.0
+    },
+    {
+      "term_audit": 92.0,
+      "size": 809,
+      "sum": 4,
+      "mean": 0.0049444
+    },
+    {
+      "term_audit": 93.0,
+      "size": 995,
+      "sum": 5,
+      "mean": 0.0050251
+    },
+    {
+      "term_audit": 94.0,
+      "size": 807,
+      "sum": 2,
+      "mean": 0.0024783
+    },
+    {
+      "term_audit": 95.0,
+      "size": 904,
+      "sum": 4,
+      "mean": 0.0044248
+    },
+    {
+      "term_audit": 96.0,
+      "size": 4467,
+      "sum": 10,
+      "mean": 0.0022386
+    },
+    {
+      "term_audit": 97.0,
+      "size": 857,
+      "sum": 24,
+      "mean": 0.0280047
+    },
+    {
+      "term_audit": 98.0,
+      "size": 787,
+      "sum": 61,
+      "mean": 0.0775095
+    },
+    {
+      "term_audit": 99.0,
+      "size": 781,
+      "sum": 89,
+      "mean": 0.1139565
+    },
+    {
+      "term_audit": 100.0,
+      "size": 749,
+      "sum": 105,
+      "mean": 0.1401869
+    },
+    {
+      "term_audit": 101.0,
+      "size": 685,
+      "sum": 124,
+      "mean": 0.1810219
+    },
+    {
+      "term_audit": 102.0,
+      "size": 972,
+      "sum": 143,
+      "mean": 0.1471193
+    },
+    {
+      "term_audit": 103.0,
+      "size": 726,
+      "sum": 165,
+      "mean": 0.2272727
+    },
+    {
+      "term_audit": 104.0,
+      "size": 714,
+      "sum": 178,
+      "mean": 0.2492997
+    },
+    {
+      "term_audit": 105.0,
+      "size": 702,
+      "sum": 168,
+      "mean": 0.2393162
+    },
+    {
+      "term_audit": 106.0,
+      "size": 701,
+      "sum": 131,
+      "mean": 0.1868759
+    },
+    {
+      "term_audit": 107.0,
+      "size": 778,
+      "sum": 162,
+      "mean": 0.2082262
+    },
+    {
+      "term_audit": 108.0,
+      "size": 1740,
+      "sum": 166,
+      "mean": 0.0954023
+    },
+    {
+      "term_audit": 109.0,
+      "size": 668,
+      "sum": 128,
+      "mean": 0.1916168
+    },
+    {
+      "term_audit": 110.0,
+      "size": 604,
+      "sum": 141,
+      "mean": 0.2334437
+    },
+    {
+      "term_audit": 114.0,
+      "size": 615,
+      "sum": 64,
+      "mean": 0.104065
+    },
+    {
+      "term_audit": 118.0,
+      "size": 681,
+      "sum": 3,
+      "mean": 0.0044053
+    },
+    {
+      "term_audit": 119.0,
+      "size": 3037,
+      "sum": 2,
+      "mean": 0.0006585
+    },
+    {
+      "term_audit": 120.0,
+      "size": 223658,
+      "sum": 166,
+      "mean": 0.0007422
+    },
+    {
+      "term_audit": 121.0,
+      "size": 1267,
+      "sum": 0,
+      "mean": 0.0
+    },
+    {
+      "term_audit": 122.0,
+      "size": 831,
+      "sum": 0,
+      "mean": 0.0
+    },
+    {
+      "term_audit": 123.0,
+      "size": 4691,
+      "sum": 0,
+      "mean": 0.0
+    },
+    {
+      "term_audit": 124.0,
+      "size": 1574,
+      "sum": 0,
+      "mean": 0.0
+    },
+    {
+      "term_audit": 125.0,
+      "size": 738,
+      "sum": 2,
+      "mean": 0.00271
+    },
+    {
+      "term_audit": 126.0,
+      "size": 6901,
+      "sum": 1,
+      "mean": 0.0001449
+    },
+    {
+      "term_audit": 129.0,
+      "size": 1191,
+      "sum": 0,
+      "mean": 0.0
+    },
+    {
+      "term_audit": 132.0,
+      "size": 1757,
+      "sum": 0,
+      "mean": 0.0
+    },
+    {
+      "term_audit": 144.0,
+      "size": 1569,
+      "sum": 0,
+      "mean": 0.0
+    },
+    {
+      "term_audit": 156.0,
+      "size": 853,
+      "sum": 0,
+      "mean": 0.0
+    },
+    {
+      "term_audit": 168.0,
+      "size": 1068,
+      "sum": 0,
+      "mean": 0.0
+    },
+    {
+      "term_audit": 179.0,
+      "size": 548,
+      "sum": 1,
+      "mean": 0.0018248
+    },
+    {
+      "term_audit": 180.0,
+      "size": 9060,
+      "sum": 0,
+      "mean": 0.0
+    },
+    {
+      "term_audit": 186.0,
+      "size": 530,
+      "sum": 0,
+      "mean": 0.0
+    },
+    {
+      "term_audit": 192.0,
+      "size": 1007,
+      "sum": 0,
+      "mean": 0.0
+    },
+    {
+      "term_audit": 204.0,
+      "size": 893,
+      "sum": 0,
+      "mean": 0.0
+    },
+    {
+      "term_audit": 240.0,
+      "size": 13810,
+      "sum": 0,
+      "mean": 0.0
+    },
+    {
+      "term_audit": 246.0,
+      "size": 870,
+      "sum": 0,
+      "mean": 0.0
+    },
+    {
+      "term_audit": 252.0,
+      "size": 1037,
+      "sum": 0,
+      "mean": 0.0
+    },
+    {
+      "term_audit": 299.0,
+      "size": 885,
+      "sum": 0,
+      "mean": 0.0
+    },
+    {
+      "term_audit": 300.0,
+      "size": 78806,
+      "sum": 0,
+      "mean": 0.0
+    },
+    {
+      "term_audit": 303.0,
+      "size": 766,
+      "sum": 0,
+      "mean": 0.0
+    },
+    {
+      "term_audit": 306.0,
+      "size": 2808,
+      "sum": 0,
+      "mean": 0.0
+    },
+    {
+      "term_audit": 309.0,
+      "size": 1034,
+      "sum": 0,
+      "mean": 0.0
+    },
+    {
+      "term_audit": 312.0,
+      "size": 3461,
+      "sum": 0,
+      "mean": 0.0
+    }
+  ],
+  "common_terms": {
+    "n": 499845,
+    "events": 228
+  },
+  "other_or_missing": {
+    "n": 198658,
+    "events": 4705
+  }
+}

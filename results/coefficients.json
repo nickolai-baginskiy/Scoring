@@ -1,0 +1,215 @@
+{
+  "fold": "FY2024",
+  "intercept": -5.978874601148832,
+  "terms": [
+    {
+      "feature": "log_amount",
+      "weight": -0.7445454503809731
+    },
+    {
+      "feature": "guarantee_pct",
+      "weight": 0.0020298789182763765
+    },
+    {
+      "feature": "relative_rate",
+      "weight": 0.5600931877718031
+    },
+    {
+      "feature": "rate_type_F",
+      "weight": -0.1461253189647979
+    },
+    {
+      "feature": "rate_type_V",
+      "weight": 0.1461593713788239
+    },
+    {
+      "feature": "method_7a General",
+      "weight": 0.1725209466317034
+    },
+    {
+      "feature": "method_7a with EWCP",
+      "weight": -0.07944099527392558
+    },
+    {
+      "feature": "method_Community Advantage Initiative",
+      "weight": 0.5564359299589096
+    },
+    {
+      "feature": "method_International Trade Loans",
+      "weight": -0.2863846031940727
+    },
+    {
+      "feature": "method_Preferred Lenders Program",
+      "weight": 0.4361140512615573
+    },
+    {
+      "feature": "method_Preferred Lenders with EWCP",
+      "weight": 0.1565122194557456
+    },
+    {
+      "feature": "method_SBA Express Program",
+      "weight": -0.5593752914685219
+    },
+    {
+      "feature": "method_Working Capital CAPLine",
+      "weight": -0.3432210638797857
+    },
+    {
+      "feature": "method_infrequent_sklearn",
+      "weight": -0.05312714107777239
+    },
+    {
+      "feature": "age_Established",
+      "weight": 0.08542753413418974
+    },
+    {
+      "feature": "age_New",
+      "weight": 0.07026459624554597
+    },
+    {
+      "feature": "age_Ownership change",
+      "weight": -0.46163474584275815
+    },
+    {
+      "feature": "age_Startup",
+      "weight": 0.34685234281169686
+    },
+    {
+      "feature": "age_Unknown",
+      "weight": -0.04087567493510779
+    },
+    {
+      "feature": "legal_form_CORPORATION",
+      "weight": 0.1351856351485655
+    },
+    {
+      "feature": "legal_form_INDIVIDUAL",
+      "weight": 0.385743832487227
+    },
+    {
+      "feature": "legal_form_PARTNERSHIP",
+      "weight": -0.5140005364712771
+    },
+    {
+      "feature": "legal_form_infrequent_sklearn",
+      "weight": -0.0068948787508080495
+    },
+    {
+      "feature": "revolver_N",
+      "weight": 0.05173797582680148
+    },
+    {
+      "feature": "revolver_Y",
+      "weight": -0.05170392341297998
+    },
+    {
+      "feature": "sector_11",
+      "weight": -0.5594102425848188
+    },
+    {
+      "feature": "sector_21",
+      "weight": -0.23004949048970305
+    },
+    {
+      "feature": "sector_22",
+      "weight": -0.042102124559179485
+    },
+    {
+      "feature": "sector_23",
+      "weight": 0.3541629089496363
+    },
+    {
+      "feature": "sector_31",
+      "weight": -0.22592616017689446
+    },
+    {
+      "feature": "sector_32",
+      "weight": 0.1559517320601308
+    },
+    {
+      "feature": "sector_33",
+      "weight": 0.11673707935655157
+    },
+    {
+      "feature": "sector_42",
+      "weight": 0.524366978608989
+    },
+    {
+      "feature": "sector_44",
+      "weight": 0.10400144404187427
+    },
+    {
+      "feature": "sector_45",
+      "weight": 0.05859426019766443
+    },
+    {
+      "feature": "sector_48",
+      "weight": 0.6035897069059315
+    },
+    {
+      "feature": "sector_49",
+      "weight": 0.008734631635228715
+    },
+    {
+      "feature": "sector_51",
+      "weight": -0.1171448641476404
+    },
+    {
+      "feature": "sector_52",
+      "weight": -0.04411835728678771
+    },
+    {
+      "feature": "sector_53",
+      "weight": -0.1639578960302512
+    },
+    {
+      "feature": "sector_54",
+      "weight": -0.012089367588127283
+    },
+    {
+      "feature": "sector_56",
+      "weight": -0.0009969542834735426
+    },
+    {
+      "feature": "sector_61",
+      "weight": -0.1641741147501709
+    },
+    {
+      "feature": "sector_62",
+      "weight": -0.40073351098329435
+    },
+    {
+      "feature": "sector_71",
+      "weight": -0.17075804976827313
+    },
+    {
+      "feature": "sector_72",
+      "weight": -0.08305388928631144
+    },
+    {
+      "feature": "sector_81",
+      "weight": 0.16664628011003102
+    },
+    {
+      "feature": "sector_infrequent_sklearn",
+      "weight": 0.12176405248309365
+    }
+  ],
+  "scaling": {
+    "log_amount": {
+      "mean": 11.983673653877196,
+      "std": 1.5498727858084846,
+      "impute": 11.918390573078392
+    },
+    "guarantee_pct": {
+      "mean": 66.6127683387991,
+      "std": 14.778002117760035,
+      "impute": 75.0
+    },
+    "relative_rate": {
+      "mean": 0.15162223638810846,
+      "std": 1.5515418826261427,
+      "impute": 0.0
+    }
+  }
+}

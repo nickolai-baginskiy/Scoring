@@ -5,7 +5,7 @@ import pandas as pd
 from threadpoolctl import threadpool_limits
 from .cohort import FEATURES
 from .design import rolling, holdout, split
-from .models import PRIMARY, PROBS, FISCAL_YEARS
+from .models import MODEL_KEYS, PROBS, FISCAL_YEARS
 from .metrics import metric, paired, wilson, buckets, psi, review_weights
 from .source import WORK, save_json
 
@@ -24,7 +24,7 @@ def segments(d):
         [0, 50_000, 150_000, 500_000, np.inf],
         labels=["<=50k", "50k-150k", "150k-500k", ">500k"],
     )
-    for key in PRIMARY:
+    for key in MODEL_KEYS:
         x[key + "_review"] = review_weights(x[key], x.funded.dt.to_period("M"))
     out = {}
     for col in SEGMENTS:
@@ -36,7 +36,7 @@ def segments(d):
             k = int(g.y.sum())
             lo, hi = wilson(k, n)
             row = dict(group=str(val), n=n, events=k, rate=k / n, lo=lo, hi=hi)
-            for key in PRIMARY:
+            for key in MODEL_KEYS:
                 row[key + "_expected"] = float(g[key].mean())
                 row[key + "_review_rate"] = float(g[key + "_review"].mean())
                 if k >= 20 and n - k >= 20:
@@ -56,9 +56,56 @@ def region_results(d):
         "n_other": len(normal),
         "rate_other": float(normal.y.mean()),
         "relative_risk": float(watch.y.mean() / normal.y.mean()),
-        "experts": {k: metric(watch, k) for k in ["logit", "boost", "local_logit"]},
+        "experts": {
+            k: metric(watch, k)
+            for k in ["logit", "local_logit", "boost", "local_boost"]
+        },
         "local_minus_general": paired(watch, "local_logit", watch, "logit"),
+        "local_boost_minus_local_logit": paired(
+            watch, "local_boost", watch, "local_logit"
+        ),
     }
+
+
+def curves(d):
+    from sklearn.metrics import roc_curve
+
+    report = {}
+    for k in MODEL_KEYS:
+        x, y, _ = roc_curve(d.y, d[k])
+        grid = np.linspace(0, 1, 101)
+        rows = []
+        for cap in [
+            0.01,
+            0.025,
+            0.05,
+            0.1,
+            0.15,
+            0.20,
+            0.3,
+            0.4,
+            0.5,
+            0.6,
+            0.7,
+            0.8,
+            0.9,
+            1.0,
+        ]:
+            w = review_weights(d[k], d.funded.dt.to_period("M"), cap)
+            rows.append(
+                [
+                    cap,
+                    round(float((w * d.y).sum() / d.y.sum()), 7),
+                    round(
+                        float((w * d.charge_amount).sum() / d.charge_amount.sum()), 7
+                    ),
+                ]
+            )
+        report[k] = {
+            "tpr_per_fpr_percent": np.interp(grid, x, y).round(6).tolist(),
+            "capacity_capture_gross": rows,
+        }
+    return report
 
 
 def report():
@@ -81,12 +128,13 @@ def report():
         if label == "walk_common":
             continue
         reg = region_results(d)
+        save_json("curves_" + label + ".json", curves(d))
         save_json("regions_" + label + ".json", reg)
-        save_json("bins_" + label + ".json", {k: buckets(d, k) for k in PRIMARY})
+        save_json("bins_" + label + ".json", {k: buckets(d, k) for k in MODEL_KEYS})
         for col, rows in segments(d).items():
             save_json(f"{label}_{col}.json", rows)
         for name, g in d.groupby("fold", sort=True):
-            by_fold.append({"id": name, **{k: metric(g, k) for k in PRIMARY}})
+            by_fold.append({"id": name, **{k: metric(g, k) for k in MODEL_KEYS}})
             hh = g[g.region == "high"]
             nn = g[g.region == "other"]
             regional.append(
@@ -97,6 +145,7 @@ def report():
                     rate_high=float(hh.y.mean()),
                     rate_other=float(nn.y.mean()),
                     local_auc=metric(hh, "local_logit")["auc"],
+                    local_boost_auc=metric(hh, "local_boost")["auc"],
                     global_auc=metric(hh, "logit")["auc"],
                 )
             )
@@ -108,12 +157,22 @@ def report():
             ],
             flush=True,
         )
-    for k in PRIMARY:
+    for k in MODEL_KEYS:
         intervals["walk_minus_fixed_" + k] = paired(common, k, fixed, k)
     summary["calendar_2018_on"] = {
-        k: metric(walk[walk.year >= 2018], k) for k in PRIMARY
+        k: metric(walk[walk.year >= 2018], k) for k in MODEL_KEYS
     }
     save_json("performance.json", summary)
+    # The fixed watchlist is held constant across the comparison. Walk-forward
+    # specialists train on their own train-time lists, so only compare national models here.
+    high = fixed.region == "high"
+    save_json(
+        "matched_watchlist.json",
+        {
+            tag: {k: metric(frame[high], k) for k in MODEL_KEYS}
+            for tag, frame in [("fixed", fixed), ("walk", common)]
+        },
+    )
     save_json("by_fold.json", by_fold)
     save_json("regional_folds.json", regional)
     save_json("intervals.json", intervals)

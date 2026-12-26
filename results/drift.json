@@ -1,0 +1,98 @@
+{
+  "holdout": {
+    "log_amount": 0.050467,
+    "guarantee_pct": 0.165439,
+    "relative_rate": 0.114606,
+    "rate_type": 0.032044,
+    "method": 0.928978,
+    "age": 0.53383,
+    "legal_form": 0.057439,
+    "revolver": 0.000974,
+    "sector": 0.0595,
+    "rate": 2.476219
+  },
+  "FY2018": {
+    "log_amount": 0.018878,
+    "guarantee_pct": 0.008661,
+    "relative_rate": 0.275015,
+    "rate_type": 0.001321,
+    "method": 0.776418,
+    "age": 0.707582,
+    "legal_form": 0.014953,
+    "revolver": 0.000333,
+    "sector": 0.027773,
+    "rate": 1.001785
+  },
+  "FY2019": {
+    "log_amount": 0.015968,
+    "guarantee_pct": 0.00821,
+    "relative_rate": 0.322338,
+    "rate_type": 0.005691,
+    "method": 1.070922,
+    "age": 1.689276,
+    "legal_form": 0.026922,
+    "revolver": 0.00311,
+    "sector": 0.022261,
+    "rate": 1.948119
+  },
+  "FY2020": {
+    "log_amount": 0.048618,
+    "guarantee_pct": 0.028776,
+    "relative_rate": 0.210169,
+    "rate_type": 1.5e-05,
+    "method": 1.016543,
+    "age": 1.529632,
+    "legal_form": 0.025462,
+    "revolver": 0.013478,
+    "sector": 0.012951,
+    "rate": 0.209811
+  },
+  "FY2021": {
+    "log_amount": 0.195003,
+    "guarantee_pct": 2.501287,
+    "relative_rate": 0.22655,
+    "rate_type": 0.00859,
+    "method": 0.952327,
+    "age": 0.532915,
+    "legal_form": 0.032201,
+    "revolver": 0.041345,
+    "sector": 0.014004,
+    "rate": 0.677097
+  },
+  "FY2022": {
+    "log_amount": 0.075742,
+    "guarantee_pct": 0.169361,
+    "relative_rate": 0.208856,
+    "rate_type": 0.015299,
+    "method": 0.527467,
+    "age": 0.607741,
+    "legal_form": 0.022968,
+    "revolver": 0.009686,
+    "sector": 0.018235,
+    "rate": 0.196189
+  },
+  "FY2023": {
+    "log_amount": 0.024734,
+    "guarantee_pct": 0.005515,
+    "relative_rate": 0.26849,
+    "rate_type": 0.026867,
+    "method": 0.192164,
+    "age": 0.746714,
+    "legal_form": 0.023351,
+    "revolver": 0.00042,
+    "sector": 0.03619,
+    "rate": 2.138767
+  },
+  "FY2024": {
+    "log_amount": 0.041501,
+    "guarantee_pct": 0.283989,
+    "relative_rate": 0.324243,
+    "rate_type": 0.033465,
+    "method": 0.134547,
+    "age": 0.528527,
+    "legal_form": 0.016769,
+    "revolver": 6.3e-05,
+    "sector": 0.054932,
+    "rate": 4.034818
+  }
+}

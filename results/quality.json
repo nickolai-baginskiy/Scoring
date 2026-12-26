@@ -1,0 +1,46 @@
+{
+  "log_amount": {
+    "missing": 0,
+    "distinct": 23896
+  },
+  "guarantee_pct": {
+    "missing": 0,
+    "distinct": 1026
+  },
+  "relative_rate": {
+    "missing": 81,
+    "distinct": 4958
+  },
+  "rate_type": {
+    "missing": 0,
+    "distinct": 2
+  },
+  "method": {
+    "missing": 0,
+    "distinct": 28
+  },
+  "age": {
+    "missing": 47064,
+    "distinct": 5
+  },
+  "legal_form": {
+    "missing": 36,
+    "distinct": 4
+  },
+  "revolver": {
+    "missing": 0,
+    "distinct": 2
+  },
+  "sector": {
+    "missing": 2,
+    "distinct": 25
+  },
+  "rate": {
+    "missing": 81,
+    "distinct": 2297
+  },
+  "term_audit": {
+    "missing": 251,
+    "distinct": 349
+  }
+}
